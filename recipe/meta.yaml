@@ -3,7 +3,7 @@
 
 package:
   name: r-onewaytests
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 42bb342112cee1a83d7f7a93d7de9538a601441caebdac97eb8caacab452d219
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
